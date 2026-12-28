@@ -1,0 +1,29 @@
+{
+  "status": "coming-soon",
+  "currency": "USD",
+  "checkout": false,
+  "note": "Add real products here when photographs, descriptions, and prices are ready. Leave price as null until a price is set. Do not publish placeholder items as inventory.",
+  "categories": [
+    {
+      "id": "rings",
+      "name": "Rings",
+      "blurb": "Diamond rings will be listed here when the first pieces are ready."
+    },
+    {
+      "id": "pendants",
+      "name": "Pendants",
+      "blurb": "Pendants will be listed here when the first pieces are ready."
+    },
+    {
+      "id": "earrings",
+      "name": "Earrings",
+      "blurb": "Earrings will be listed here when the first pieces are ready."
+    },
+    {
+      "id": "bracelets",
+      "name": "Bracelets",
+      "blurb": "Bracelets will be listed here when the first pieces are ready."
+    }
+  ],
+  "products": []
+}

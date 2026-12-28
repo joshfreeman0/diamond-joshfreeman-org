@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Diamond · United States government headquarters</title>
+<meta name="description" content="The Diamond is the original ten-mile-square federal district on the Potomac, authorized by the Residence Act of July 16, 1790. South corner: Jones Point. Independent site, not affiliated with the U.S. government.">
+<link rel="canonical" href="https://diamond.joshfreeman.org/">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Diamond">
+<meta property="og:title" content="The Diamond · United States government headquarters">
+<meta property="og:description" content="The original ten-mile-square federal district on the Potomac, with its south corner at Jones Point.">
+<meta property="og:url" content="https://diamond.joshfreeman.org/">
+<meta property="og:image" content="https://diamond.joshfreeman.org/assets/og-diamond.jpg">
+<meta property="og:image:secure_url" content="https://diamond.joshfreeman.org/assets/og-diamond.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Diamond, the original federal district, with a faceted emblem and the Jones Point lighthouse">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Diamond · United States government headquarters">
+<meta name="twitter:description" content="The original ten-mile-square federal district on the Potomac, with its south corner at Jones Point.">
+<meta name="twitter:image" content="https://diamond.joshfreeman.org/assets/og-diamond.jpg">
+<meta name="twitter:image:alt" content="The Diamond, the original federal district, with a faceted emblem and the Jones Point lighthouse">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="topnav" aria-label="Site navigation">
+  <div class="topnav-inner">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#13294b"/>
+        <polygon points="32,8 54,32 32,56 10,32" fill="none" stroke="#f0d078" stroke-width="2.2"/>
+        <polygon points="32,16 46,32 32,48 18,32" fill="#d4aa37"/>
+        <polygon points="32,16 39,32 32,32" fill="#f6e7b0"/>
+        <polygon points="32,16 25,32 32,32" fill="#c59b27"/>
+      </svg>
+      <span>The Diamond</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">☰</button>
+    <div class="navlinks" id="navLinks">
+      <a href="#map">Map</a>
+      <a href="#founding">Founding</a>
+      <a href="#seat">Seat of government</a>
+      <a href="#proposals">Proposals</a>
+      <a href="#danubia">Danubia</a>
+      <a class="shop-link" href="shop/">Shop</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Original federal district · Potomac River</p>
+      <h1>The Diamond</h1>
+      <p class="lead">The Diamond is Josh Freeman’s name for the original ten-mile-square federal district on the Potomac, authorized by the Residence Act of July 16, 1790. Its south corner is at Jones Point in Alexandria, Virginia. This site is about that district as the headquarters of the United States government: how it was founded, how it was laid out, and how it might be governed.</p>
+      <p class="hero-note">This site is independent and is not affiliated with the United States government. No known record says whether the first 1791 south cornerstone carried any markings. The weathered stone at Jones Point today is the 1794 replacement.</p>
+      <p class="hero-meta">Jones Point · Friday, April 15, 1791, 3 o’clock · South corner of the federal district</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#map">Open the Diamond map</a>
+        <a class="btn btn-ghost" href="#founding">Read the founding</a>
+        <a class="btn btn-ghost" href="https://joshfreeman.org/us/dc-vr/">D.C. 3D / VR model</a>
+      </div>
+    </div>
+    <div class="emblem-wrap" aria-hidden="true">
+      <svg class="emblem" viewBox="0 0 420 420" role="img">
+        <title>Faceted diamond and ring framing the original district outline</title>
+        <circle class="ring" cx="210" cy="210" r="188" fill="none" stroke="#c59b27" stroke-width="1.4" stroke-dasharray="3 11" opacity="0.7"/>
+        <circle cx="210" cy="210" r="172" fill="none" stroke="#f0d078" stroke-width="7" opacity="0.28"/>
+        <circle cx="210" cy="210" r="172" fill="none" stroke="#f0d078" stroke-width="1.6"/>
+        <polygon points="210,58 362,210 210,362 58,210" fill="rgba(19,41,75,0.55)" stroke="#f0d078" stroke-width="2.4"/>
+        <g class="facet">
+          <polygon points="210,92 328,210 210,328 92,210" fill="#13294b" stroke="#d4aa37" stroke-width="1.6"/>
+          <polygon points="210,92 254,210 210,210" fill="#f6e7b0" opacity="0.9"/>
+          <polygon points="210,92 166,210 210,210" fill="#e0bf55"/>
+          <polygon points="166,210 210,210 210,328" fill="#b8891d"/>
+          <polygon points="254,210 210,210 210,328" fill="#d4aa37"/>
+          <polygon points="210,128 292,210 210,292 128,210" fill="none" stroke="#f0d078" stroke-width="1.2" opacity="0.7"/>
+        </g>
+        <circle class="pulse" cx="210" cy="328" r="6" fill="#c45b6a"/>
+        <text x="210" y="348" text-anchor="middle" fill="#f0d078" font-family="Georgia, serif" font-size="12">Jones Point</text>
+      </svg>
+    </div>
+  </header>
+
+  <div class="facts">
+    <div class="fact"><strong>July 16, 1790</strong><span>The Residence Act authorized a federal district not exceeding ten miles square on the Potomac.</span></div>
+    <div class="fact"><strong>About 100 square miles</strong><span>The surveyed district is a diamond of ten miles on each side, with four corners.</span></div>
+    <div class="fact"><strong>April 15, 1791</strong><span>The south cornerstone was set at Jones Point. The gathering began at 3 o’clock.</span></div>
+    <div class="fact"><strong>1800</strong><span>The Residence Act required the government to move to the district on the first Monday in December 1800.</span></div>
+  </div>
+
+  <nav class="toc" aria-label="On this page">
+    <a href="#map">Map</a>
+    <a href="#founding">Founding</a>
+    <a href="#jones-point">Jones Point</a>
+    <a href="#seat">Seat of government</a>
+    <a href="#proposals">Governance proposals</a>
+    <a href="#danubia">Danubia</a>
+    <a href="shop/">Shop</a>
+  </nav>
+
+  <section class="map-shell" id="map" aria-labelledby="map-heading">
+    <div class="map-toolbar">
+      <h2 id="map-heading" class="eyebrow map-heading">Original district map</h2>
+      <div class="seg" role="group" aria-label="Map style">
+        <button type="button" id="styleSat" aria-pressed="true">Satellite</button>
+        <button type="button" id="styleMap" aria-pressed="false">Map</button>
+      </div>
+      <div class="zoom-btns">
+        <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+        <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+      </div>
+      <div class="view-btns">
+        <button type="button" id="viewDiamond">The Diamond</button>
+        <button type="button" id="viewJones">Jones Point</button>
+      </div>
+    </div>
+    <div id="diamond-map" role="application" aria-label="Interactive map of the original federal district, its four corners, and Jones Point"></div>
+    <div class="place-card open" id="placeCard" aria-live="polite">
+      <h3 id="placeName">The Diamond</h3>
+      <p id="placeSub">Original 10-by-10-mile federal district</p>
+      <p id="placeSummary">The Residence Act of July 16, 1790 authorized a federal district not exceeding ten miles square on the Potomac. The surveyed district is a diamond of about 100 square miles, with its south corner at Jones Point.</p>
+      <a class="source-link" id="placeSource" href="https://history.house.gov/Historical-Highlights/1700s/The-Permanent-Seat-of-Government-Act/">U.S. House of Representatives</a>
+      <div class="place-actions" id="placeActions">
+        <a href="https://joshfreeman.org/us/dc-vr/">Washington, D.C. model</a>
+        <a href="#founding">Founding of the district</a>
+      </div>
+    </div>
+    <div class="place-chips" aria-label="Places on the map">
+      <button type="button" class="place-chip on" data-id="diamond">The Diamond</button>
+      <button type="button" class="place-chip" data-id="jones-point">Jones Point</button>
+      <button type="button" class="place-chip" data-id="west">West corner</button>
+      <button type="button" class="place-chip" data-id="north">North corner</button>
+      <button type="button" class="place-chip" data-id="east">East corner</button>
+      <button type="button" class="place-chip" data-id="capitol">Capitol</button>
+    </div>
+  </section>
+  <p class="map-note">Pinch or use the zoom buttons. The gold outline follows the four surveyed corners. Satellite imagery © Esri. Street map © OpenStreetMap.</p>
+
+  <section class="block" id="founding">
+    <h2>Founding of the district</h2>
+    <p>The Residence Act of July 16, 1790 authorized a permanent seat of government in a district not exceeding ten miles square on the river Potomac. Philadelphia remained the temporary seat until the move. The Residence Act required the government to move to the federal district on the first Monday in December 1800.</p>
+    <p>Andrew Ellicott surveyed the district. Thomas Jefferson, as Secretary of State, gave Ellicott his instructions. Benjamin Banneker, a free Black astronomer, made the astronomical observations that fixed the south corner. Ellicott’s other assistants included his brothers Joseph and Benjamin, Isaac Roberdeau, George Fenwick, and Isaac Briggs. Pierre Charles L’Enfant planned the city itself.</p>
+    <ol class="timeline">
+      <li><b>July 16, 1790.</b> The Residence Act authorized a federal district not exceeding ten miles square on the Potomac. <a href="https://history.house.gov/Historical-Highlights/1700s/The-Permanent-Seat-of-Government-Act/">House History</a></li>
+      <li><b>1791.</b> Ellicott’s survey fixed the ten-mile square. Banneker’s observations fixed the south corner.</li>
+      <li><b>Friday, April 15, 1791.</b> The south cornerstone was set at Jones Point. The gathering began at 3 o’clock. <a href="https://www.nps.gov/places/information-panel-dc-s-first-building-block.htm">National Park Service</a></li>
+      <li><b>October 13, 1792.</b> Peter Casanave, Master of Maryland Lodge No. 9 of Georgetown, laid the cornerstone of the President’s House.</li>
+      <li><b>September 18, 1793.</b> Three lodges laid the U.S. Capitol cornerstone with George Washington.</li>
+      <li><b>March 25, 1794.</b> The commissioners ordered the first south stone replaced with a larger stone lettered “The beginning of the Territory of Columbia.” That second stone was in place by June 21, 1794.</li>
+      <li><b>December 1800.</b> The seat of government moved from Philadelphia to the District of Columbia.</li>
+      <li><b>July 9, 1846.</b> Congress retroceded Alexandria County to Virginia, leaving the District of Columbia on the Maryland side of the Potomac. The original Diamond is now partly in Virginia. <a href="https://www.archives.gov/research/guide-fed-records/groups/351.html">National Archives</a></li>
+    </ol>
+    <div class="photo-grid">
+      <figure>
+        <img src="photos/ellicott-map.webp" width="1050" height="1400" alt="Ellicott topographic map of the federal city on a Jones Point panel" loading="lazy" decoding="async">
+        <figcaption>Ellicott’s topographic map of the federal city, on the Jones Point panel. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/benjamin-banneker-plaque.webp" width="1050" height="1400" alt="Plaque with a mathematical puzzle from Benjamin Banneker's 1793 astronomical journal" loading="lazy" decoding="async">
+        <figcaption>Plaque with a puzzle from Benjamin Banneker’s astronomical journal, 1793. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="jones-point">
+    <h2>Jones Point and the south cornerstone</h2>
+    <div class="photo-grid">
+      <figure>
+        <img src="photos/south-cornerstone-1794.webp" width="1400" height="1050" alt="Weathered 1794 second south cornerstone standing among plants at Jones Point" loading="lazy" decoding="async">
+        <figcaption>The weathered 1794 second stone, the replacement south cornerstone, at Jones Point. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/1791-commemoration-plaque.webp" width="1050" height="1400" alt="Plaque commemorating the cornerstone laid on April 15, 1791" loading="lazy" decoding="async">
+        <figcaption>Commemoration plaque for the cornerstone laid on April 15, 1791. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/jones-point-lighthouse.webp" width="1400" height="1050" alt="Jones Point Lighthouse keeper's house beside the Potomac" loading="lazy" decoding="async">
+        <figcaption>The Jones Point Lighthouse keeper’s house, with the Potomac beyond. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/four-cornerstones.webp" width="1050" height="1400" alt="National Park Service panel showing the four cornerstones of the original district" loading="lazy" decoding="async">
+        <figcaption>Park panel on the four cornerstones. The south stone’s inscription is worn away. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+    </div>
+    <p>On Friday, April 15, 1791, Alexandria Lodge No. 22 set a small ceremonial stone at Jones Point, where Andrew Ellicott’s survey fixed the south corner of the new federal district. A contemporary account says the mayor and the lodges met the Commissioners at three o’clock, and the gathering then proceeded to Jones Point. Commissioners Daniel Carroll and David Stuart attended. Elisha Cullen Dick presided. Reverend James Muir gave the address now on the plaque at the site. No known record says whether that first stone carried any markings.</p>
+    <p>On March 25, 1794, the commissioners ordered the first stone replaced with a larger stone lettered “The beginning of the Territory of Columbia.” That second stone was in place by June 21, 1794. The weathered stone at Jones Point today is that 1794 replacement, the second south boundary stone. Its inscription has worn away.</p>
+    <p>A 1937 book, <cite>Washington City and Capital</cite>, says the original 1791 stone was later buried beneath the fence around nearby St. Mary’s Catholic Cemetery. The cemetery was established in 1795, so if that happened, it was some time after the stone was removed. This site proposes a ground-penetrating radar survey along the cemetery’s early fence line to look for the buried stone without disturbing graves. Any search would need the church’s permission and archaeological oversight. That search is a proposal only.</p>
+    <h3>Lodge and people</h3>
+    <ul>
+      <li>Alexandria Lodge No. 22 laid the first stone. George Washington served as its Master from April 1788 to December 1789. He chose the site and visited Jones Point in March 1791, but he did not attend the 1791 ceremony.</li>
+      <li>Elisha Cullen Dick, David Stuart, James Muir, Daniel Carroll, Robert McCrea, and Michael Gretter are recorded at the ceremony. Andrew Ellicott fixed the spot. There is no record that Ellicott was a Freemason.</li>
+      <li>Benjamin Banneker made the astronomical observations that fixed the south corner. Thomas Jefferson, as Secretary of State, gave Ellicott his instructions. Thomas Johnson was the third district commissioner.</li>
+    </ul>
+    <div class="photo-grid">
+      <figure>
+        <img src="photos/south-cornerstone-window.webp" width="1400" height="1050" alt="The 1794 second south cornerstone seen through a metal grate" loading="lazy" decoding="async">
+        <figcaption>The same 1794 second stone, seen through the grate that now covers it. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/nations-capital-begins-here.webp" width="1400" height="1050" alt="Park sign titled The Nation's Capital Begins Here, 1791 to 1793" loading="lazy" decoding="async">
+        <figcaption>Park sign, “The Nation’s Capital Begins Here,” 1791–1793. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/potomac-from-jones-point.webp" width="1400" height="1050" alt="View across the Potomac from Jones Point toward the far shore" loading="lazy" decoding="async">
+        <figcaption>The Potomac from Jones Point. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+      <figure>
+        <img src="photos/woodrow-wilson-bridge.webp" width="1400" height="1050" alt="Underside of the Woodrow Wilson Bridge at Jones Point" loading="lazy" decoding="async">
+        <figcaption>Beneath the Woodrow Wilson Bridge at Jones Point. Photo: Josh Freeman, July 5, 2025</figcaption>
+      </figure>
+    </div>
+    <p>
+      <a class="related" href="https://joshfreeman.org/us/south-cornerstone/">Full south cornerstone history →</a>
+      <a class="related" href="https://joshfreeman.org/us/masonry/">Freemasonry history and map →</a>
+      <a class="related" href="https://joshfreeman.org/us/dc-vr/?spot=jones-point">Jones Point in the D.C. model →</a>
+    </p>
+    <p class="note">Sources: <a href="https://www.nps.gov/places/information-panel-dc-s-first-building-block.htm">National Park Service, DC’s First Building Block</a>; <a href="https://www.boundarystones.org/view.php?stone=SOUTH">boundarystones.org, South cornerstone</a>; <a href="https://www.boundarystones.org/articles/rchs_1915.pdf">Records of the Columbia Historical Society, Vol. 18</a>; <a href="https://joshfreeman.org/us/south-cornerstone/">south cornerstone history</a>.</p>
+  </section>
+
+  <section class="block" id="seat">
+    <h2>The seat of government</h2>
+    <p>Washington, D.C. is the capital, inside the original federal district whose south corner is Jones Point. The federal government moved from Philadelphia to the District of Columbia in 1800. The Capitol is the meeting place of Congress. The President’s House, later called the White House, is the president’s residence and office. James Hoban was the architect of the President’s House.</p>
+    <div class="card-grid">
+      <div class="mini"><strong>The Capitol</strong><span>Congress meets here. The cornerstone was laid on September 18, 1793, with George Washington and three lodges present.</span></div>
+      <div class="mini"><strong>The White House</strong><span>The President’s House cornerstone was laid on October 13, 1792. The building is the executive seat inside the capital.</span></div>
+      <div class="mini"><strong>The federal layout</strong><span>L’Enfant planned the city. The 1791 survey covered land from Maryland and Virginia. After 1846 the District of Columbia remained on the Maryland side of the Potomac.</span></div>
+    </div>
+    <p>The existing 3D and VR model of Washington, D.C. shows the White House, the Capitol area, the restored 10-by-10-mile federal district, and all 40 replacement boundary markers: four cornerstones and 36 intermediate stones at one-mile intervals around the 40-mile perimeter.</p>
+    <p>
+      <a class="related" href="https://joshfreeman.org/us/dc-vr/">Open the Washington, D.C. 3D / VR model →</a>
+      <a class="related" href="https://joshfreeman.org/us/vr/">United States VR →</a>
+      <a class="related" href="https://joshfreeman.org/us/">United States page on joshfreeman.org →</a>
+    </p>
+    <p class="note">The 3D model is an independent architectural concept. It is not a government publication.</p>
+  </section>
+
+  <section class="block" id="proposals">
+    <h2>Governance proposals</h2>
+    <p class="concept-banner">Concept proposals · not adopted law</p>
+    <p>The following ideas are Josh Freeman’s proposals for how the Diamond might be governed. They are not current law, and they are not affiliated with the United States government.</p>
+
+    <h3>The Diamond Social Compact</h3>
+    <p>The Diamond Social Compact is a proposed American social-security system headquartered in the Diamond. It keeps the national insurance idea of today’s Social Security and rebuilds the record, the disability rules, the claims clock, and the long-range financing.</p>
+    <p>The headquarters office would be the Diamond Social Security Administration. Each person would hold one Diamond Social Security Account: a portable lifetime record of covered work, care credits, contributions, and benefit status. The account would follow the person across states, jobs, and family changes. Medicare, Medicaid, workers’ compensation, and Supplemental Security Income would stay in place while the account becomes the common record.</p>
+
+    <figure class="svg-figure">
+      <svg viewBox="0 0 360 228" role="img" aria-labelledby="account-title account-desc">
+        <title id="account-title">One portable Diamond Social Security Account</title>
+        <desc id="account-desc">A person carries one lifetime account that records work in any state and is administered from headquarters in the Diamond.</desc>
+        <rect x="8" y="8" width="344" height="212" rx="14" fill="none" stroke="#c59b27" stroke-width="1.5"/>
+        <polygon points="180,28 248,96 180,164 112,96" fill="none" stroke="#f0d078" stroke-width="2.4"/>
+        <polygon points="180,42 236,96 180,150 124,96" fill="#13294B"/>
+        <text x="180" y="90" text-anchor="middle" fill="#f0d078" font-size="13" font-family="Georgia, serif">Diamond</text>
+        <text x="180" y="108" text-anchor="middle" fill="#f7f4ec" font-size="11" font-family="system-ui, sans-serif">Headquarters</text>
+        <circle cx="180" cy="164" r="5" fill="#c45b6a"/>
+        <text x="180" y="184" text-anchor="middle" fill="#e8b4bc" font-size="12" font-family="system-ui, sans-serif">Jones Point</text>
+        <rect x="18" y="76" width="86" height="56" rx="8" fill="#10192b" stroke="#c59b27" stroke-width="1.4"/>
+        <text x="61" y="100" text-anchor="middle" fill="#f0d078" font-size="12" font-weight="700" font-family="system-ui, sans-serif">One account</text>
+        <text x="61" y="118" text-anchor="middle" fill="#b7c0cc" font-size="11" font-family="system-ui, sans-serif">lifetime record</text>
+        <rect x="256" y="76" width="86" height="56" rx="8" fill="#10192b" stroke="#c59b27" stroke-width="1.4"/>
+        <text x="299" y="100" text-anchor="middle" fill="#f0d078" font-size="12" font-weight="700" font-family="system-ui, sans-serif">Any state</text>
+        <text x="299" y="118" text-anchor="middle" fill="#b7c0cc" font-size="11" font-family="system-ui, sans-serif">same record</text>
+        <path d="M104 104 H112" stroke="#c59b27" stroke-width="2"/>
+        <path d="M248 104 H256" stroke="#c59b27" stroke-width="2"/>
+        <text x="180" y="210" text-anchor="middle" fill="#b7c0cc" font-size="12" font-family="system-ui, sans-serif">Retirement · Disability · Survivors</text>
+      </svg>
+      <figcaption>One Diamond Social Security Account, kept for life and administered from the Diamond. Illustrative diagram, not a map of offices.</figcaption>
+    </figure>
+
+    <h3>Three coverages on one account</h3>
+    <div class="card-grid">
+      <div class="mini"><strong>Retirement</strong><span>A monthly benefit based on the account’s covered earnings, with a published early-claim age and a full retirement age set in the compact.</span></div>
+      <div class="mini"><strong>Disability</strong><span>Support tied to assessed work capacity, including partial-disability tiers, so a person can work without losing the whole benefit at a cliff.</span></div>
+      <div class="mini"><strong>Survivors</strong><span>Monthly payments for an eligible spouse, child, or dependent parent, drawn from the same lifetime account.</span></div>
+    </div>
+    <p>Caregiving years would earn care credits on the account, so raising a child or caring for a disabled family member would not leave a blank stretch in the record. Extra credits would help eligibility. The benefit amount would still rest mainly on covered earnings, as it does today.</p>
+
+    <h3>Disability support that rewards work</h3>
+    <p>This is the center of the compact. Today’s Social Security disability rules pay only for total disability. After a trial work period and an extended period of eligibility, earnings over the substantial-gainful-activity limit can stop the cash benefit for that month, and later end it. The compact would replace that cliff with a gradual taper and with partial-disability tiers.</p>
+    <div class="tier-grid">
+      <div class="tier"><strong>Full disability · <em>100%</em></strong><span>Little or no sustained work capacity. The full assessed benefit is paid.</span></div>
+      <div class="tier"><strong>Severe partial · <em>75%</em></strong><span>Some work is possible. The tier benefit is paid, then tapered as earnings rise.</span></div>
+      <div class="tier"><strong>Moderate partial · <em>50%</em></strong><span>Regular part-time or limited work is possible, with the same taper.</span></div>
+      <div class="tier"><strong>Mild partial · <em>25%</em></strong><span>Most work is possible, with workplace supports and a smaller cash tier.</span></div>
+    </div>
+    <p>A modest first band of earnings would be disregarded. After that band, the cash benefit would fall by about half of each extra dollar earned. Combined income would still rise when the person worked. Crossing a line would never drop the benefit to zero in one step. The percentages and the taper are illustrative design choices, not a forecast of cost.</p>
+    <p>If work does not last, the prior tier would restore automatically on the next payment cycle, without a new application, so long as the medical condition still meets the compact’s rules. Medicare or other attached health coverage, and workplace supports, would stay in place during the taper. During an appeal, the current tier could continue until a decision is issued.</p>
+
+    <h3>Faster claims, with a person still available</h3>
+    <p>One digital application would open or update the Diamond Account. The same file would serve retirement, disability, and survivor claims. In-person help would remain at local offices and at a Diamond service hall for people who cannot or do not wish to file online. Paper filing would stay available.</p>
+    <div class="deadline-grid">
+      <div class="deadline"><strong>30 days</strong><span>Published decision deadline for a complete retirement or survivor claim.</span></div>
+      <div class="deadline"><strong>60 days</strong><span>Published decision deadline for a complete disability claim, including the medical review.</span></div>
+      <div class="deadline"><strong>45 days</strong><span>Published decision deadline for each administrative appeal step.</span></div>
+    </div>
+    <p>If the office missed a deadline, the claimant would receive a written reason and a new date. A claimant could appoint a representative. Notices would state the decision, the evidence used, and the next appeal step in plain language.</p>
+
+    <h3>Sustainable funding</h3>
+    <p>The compact would keep a dedicated social-insurance contribution on covered earnings, collected with a published ceiling, and keep separate trust accounts for retirement, disability, and survivors. Trustees would publish an annual report. A published demographic formula would adjust the contribution rate, the taxable ceiling, and the full retirement age in small steps when longer life and a smaller worker share require it. Congress would retain the power to override the formula by statute. Care credits and a broader contribution base would support the system as the population ages. No benefit already in payment would be cut by the formula without a separate act of Congress.</p>
+
+    <h3>Transition from today’s Social Security Administration</h3>
+    <ol class="timeline">
+      <li><b>Mirror.</b> Copy current earnings records into Diamond Accounts. Field offices keep serving the public. No benefit in payment changes.</li>
+      <li><b>Dual accrual.</b> Contributions after a start date post to the Diamond Account. Rights already earned under current law are honored in full.</li>
+      <li><b>New claims.</b> Disability and survivor claims filed after the start date use the compact rules, including partial-disability tiers and the taper.</li>
+      <li><b>Retirement conversion.</b> Retirement benefits convert with a no-loss guarantee: the monthly amount is the higher of the current-law amount and the compact amount. Local Social Security offices become Diamond service offices.</li>
+    </ol>
+    <p>Supplemental Security Income would remain a separate needs-based program during the transition, still administered with the same local offices, so people with limited income and resources would not lose that floor.</p>
+
+    <h3>Oversight and appeals</h3>
+    <p>An independent inspector, appointed for a fixed term and removable only for cause, would audit claim deadlines, taper calculations, and trust-account reports, and would publish findings. A public ombuds office would take complaints that are not themselves appeals.</p>
+    <p>The appeal path would stay familiar: reconsideration by a reviewer who did not make the first decision; a hearing before an administrative law judge; review by an appeals board; and a civil action in federal district court. Each administrative step would carry the 45-day decision deadline. The current benefit tier could continue during the appeal. Missing a filing deadline would still allow a late appeal for good cause, as today.</p>
+
+    <h3>Today and the compact</h3>
+    <div class="compare-grid">
+      <div class="compare-card">
+        <h3>The record</h3>
+        <p class="now"><b>Today.</b> The Social Security Administration keeps an earnings record and pays retirement, survivor, and disability insurance from that record.</p>
+        <p><b>Compact.</b> One Diamond Social Security Account would hold the same lifetime record, plus care credits and disability-tier status, and would follow the person across states.</p>
+      </div>
+      <div class="compare-card">
+        <h3>Disability and work</h3>
+        <p class="now"><b>Today.</b> Social Security pays only for total disability. After a trial work period and an extended period of eligibility, earnings over the substantial-gainful-activity limit can end the cash benefit.</p>
+        <p><b>Compact.</b> Partial-disability tiers and a gradual earnings taper would replace the cliff. If work does not last, the prior tier would restore without a new application.</p>
+      </div>
+    </div>
+    <p class="note">Sources for current Social Security rules: <a href="https://www.ssa.gov/benefits/retirement/">retirement</a>, <a href="https://www.ssa.gov/benefits/disability/">disability eligibility</a>, <a href="https://www.ssa.gov/disability/work">returning to work</a>, and <a href="https://www.ssa.gov/benefits/disability/appeal.html">appeals</a>. The 2026 Trustees Report projects that, if the two Social Security trust funds were combined, reserves would be depleted in the third quarter of 2034, after which continuing income would pay 83 percent of scheduled benefits. This section is a concept proposal. It is not adopted law.</p>
+    <p><a class="related" href="https://joshfreeman.org/us/#diamond-security">Read the full compact on the United States page →</a></p>
+  </section>
+
+  <section class="block" id="danubia">
+    <h2>Danubia, eastern administrative city</h2>
+    <p class="concept-banner">Concept proposal · shared administration</p>
+    <p>This site proposes that Danubia serve as the Diamond’s eastern administrative city for Europe. The Diamond remains the ten-mile federal district whose south corner is Jones Point. Danubia, on the Danube, would host counterpart offices for European civic work under a shared-administration compact.</p>
+    <p>The proposal is for coordinated administration. European states would keep their own governments and territory. Danubia would run the European counterpart of the Diamond Social Compact, the Danube Social Compact. Shared administration would leave each treasury separate.</p>
+    <p><a class="related" href="https://danubia.joshfreeman.org">Open the Danubia plan →</a></p>
+  </section>
+
+  <section class="block" id="shop-tease">
+    <h2>Shop</h2>
+    <div class="shop-tease">
+      <div>
+        <p class="concept-banner">Coming soon · secondary to the headquarters site</p>
+        <p>A small jewelry shop will sit beside this site. Rings, pendants, earrings, and bracelets will be listed when pieces, photographs, and prices are ready. Nothing is for sale yet, and there is no checkout.</p>
+        <p><a class="related" href="shop/">Visit the coming-soon shop →</a></p>
+      </div>
+      <div class="shop-card" aria-hidden="true">
+        <div class="art">
+          <svg viewBox="0 0 160 160">
+            <circle cx="80" cy="92" r="38" fill="none" stroke="#d4aa37" stroke-width="8"/>
+            <polygon points="80,28 98,52 80,70 62,52" fill="#f0d078"/>
+            <polygon points="80,28 89,52 80,52" fill="#fff3c4"/>
+          </svg>
+        </div>
+        <div class="body">
+          <span class="badge-soon">Coming soon</span>
+          <h3>Diamond jewelry</h3>
+          <p>Illustrated placeholder. No inventory is listed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-foot">
+    <div class="foot-links">
+      <a href="https://joshfreeman.org/">joshfreeman.org</a>
+      <a href="https://joshfreeman.org/us/">United States</a>
+      <a href="https://joshfreeman.org/us/south-cornerstone/">South cornerstone</a>
+      <a href="https://joshfreeman.org/us/dc-vr/">D.C. 3D / VR</a>
+      <a href="https://danubia.joshfreeman.org">Danubia</a>
+      <a href="shop/">Shop</a>
+    </div>
+    <p class="disclaimer">This site is independent and is not affiliated with the United States government. Historical notes follow public sources cited on the page. Governance sections are proposals, not adopted law.</p>
+  </footer>
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="js/places.js"></script>
+<script src="js/map.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>
