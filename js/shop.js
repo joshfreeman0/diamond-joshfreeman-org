@@ -77,7 +77,7 @@
     });
   });
 
-  fetch("catalog.json", { credentials: "same-origin" })
+  fetch("shop/catalog.json", { credentials: "same-origin" })
     .then(function (res) {
       if (!res.ok) throw new Error("catalog");
       return res.json();

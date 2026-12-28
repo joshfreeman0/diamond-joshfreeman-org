@@ -1,10 +1,6 @@
 # The Diamond
 
-Independent site for **The Diamond**, Josh Freeman’s name for the original ten-mile-square federal district on the Potomac. The Residence Act of July 16, 1790 authorized that district. Its south corner is at Jones Point in Alexandria, Virginia.
-
-The core of the site is the United States government headquarters: the capital district, its founding, its layout, and labeled governance proposals. A coming-soon jewelry shop lives at `/shop/` and is secondary.
-
-This site is not affiliated with the United States government.
+Diamond jewelry shop for [diamond.joshfreeman.org](https://diamond.joshfreeman.org). The collection is coming soon: rings, pendants, earrings, and bracelets.
 
 ## Live site
 
@@ -14,10 +10,9 @@ GitHub Pages publishes the plain static files from the root of `main`. There is 
 
 ## What’s here
 
-- `index.html` — headquarters site, interactive district map, founding history, seat of government, proposals
-- `shop/` — coming-soon jewelry storefront
+- `index.html` — diamond jewelry shop
+- `shop/index.html` — redirects `/shop/` to `/`
 - `shop/catalog.json` — categories and an empty product list ready to fill later
-- `photos/` — Jones Point photographs by Josh Freeman, July 5, 2025
 - `CNAME` — `diamond.joshfreeman.org`
 - `.nojekyll` — serve the files as-is on GitHub Pages
 
