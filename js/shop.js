@@ -22,8 +22,7 @@
         '<div class="art">' + (illustrations[cat.id] || illustrations.rings) + "</div>" +
         '<div class="body"><span class="badge-soon">Coming soon</span>' +
         "<h2>" + esc(cat.name) + "</h2>" +
-        "<p>" + esc(cat.blurb) + "</p>" +
-        "<p>No pieces, photographs, or prices are listed yet.</p></div></article>";
+        "<p>" + esc(cat.blurb) + "</p></div></article>";
     }).join("");
   }
 
@@ -60,10 +59,8 @@
     }) : [];
     if (!products.length) {
       grid.innerHTML = categoryCards(catalog);
-      document.getElementById("catalog-note").hidden = false;
     } else {
       grid.innerHTML = productCards(products);
-      document.getElementById("catalog-note").hidden = true;
     }
     applyFilter();
   }
@@ -90,6 +87,6 @@
       render(catalog);
     })
     .catch(function () {
-      document.getElementById("grid").innerHTML = '<p class="empty-catalog">The shop catalog could not be loaded. Please refresh the page.</p>';
+      document.getElementById("grid").innerHTML = '<p class="empty-catalog">The collection could not be loaded. Please refresh the page.</p>';
     });
 })();

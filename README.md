@@ -23,7 +23,7 @@ GitHub Pages publishes the plain static files from the root of `main`. There is 
 
 ## Adding shop pieces later
 
-Edit `shop/catalog.json`. Keep `products` empty until real pieces, photographs, and prices exist. Do not publish placeholder drawings as inventory. The shop has no checkout.
+When real jewelry is ready, add each piece to the `products` list in `shop/catalog.json`. Give it a name, category, description, photograph path, and price. Set `published` to `true` only for a real piece. Leave `price` as `null` until a price is set. Keep `products` empty until then. Do not publish the category drawings as pieces for sale. The shop page does not take orders.
 
 ## Local preview
 
